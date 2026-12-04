@@ -8,6 +8,8 @@ Claude等顶级AI大模型公益站精选的自动变动记录：站点上下线
 
 ## 2026-12-04
 
+- 🟢 GoRouter 恢复在线 <sub>20:53 UTC</sub>
+- 🟢 JustDoWork 恢复在线 <sub>20:53 UTC</sub>
 - 🔴 JustDoWork 探测不到了：注册页与公开接口都没响应 <sub>07:57 UTC</sub>
 
 ## 2026-12-03
