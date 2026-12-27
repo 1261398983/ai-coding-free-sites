@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26T21:52:04.530Z",
+  "generatedAt": "2026-12-27T05:48:19.909Z",
   "sites": [
     {
       "id": "agentrouter",
-      "checkedAt": "2026-12-26T21:51:58.314Z",
+      "checkedAt": "2026-12-27T05:48:13.843Z",
       "online": true,
-      "latencyMs": 320,
+      "latencyMs": 315,
       "error": "invalid json",
       "systemName": "Agent Router",
       "version": "init-20260901-138138e7",
@@ -147,7 +147,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1096,
+        "ms": 1378,
         "attempts": 1
       },
       "mirrors": [
@@ -177,10 +177,10 @@
     },
     {
       "id": "tabitoken",
-      "checkedAt": "2026-12-26T21:51:57.634Z",
+      "checkedAt": "2026-12-27T05:48:13.519Z",
       "apiOk": false,
       "pricingOk": false,
-      "latencyMs": 205,
+      "latencyMs": 218,
       "error": "HTTP 404",
       "systemName": "TaBiAI",
       "version": "init-20260817-f880a343",
@@ -272,7 +272,7 @@
       "signup": {
         "status": 403,
         "ok": false,
-        "ms": 257,
+        "ms": 400,
         "attempts": 1
       },
       "mirrors": [],
@@ -294,10 +294,10 @@
     },
     {
       "id": "gorouter",
-      "checkedAt": "2026-12-26T21:51:58.008Z",
+      "checkedAt": "2026-12-27T05:48:13.877Z",
       "apiOk": false,
       "pricingOk": false,
-      "latencyMs": 30,
+      "latencyMs": 39,
       "error": "HTTP 404",
       "systemName": "GoRouter",
       "version": "init-20260813-3cd90886",
@@ -355,7 +355,7 @@
       "signup": {
         "status": 403,
         "ok": false,
-        "ms": 270,
+        "ms": 469,
         "attempts": 1
       },
       "mirrors": [],
@@ -377,9 +377,9 @@
     },
     {
       "id": "justdowork",
-      "checkedAt": "2026-12-26T21:51:57.574Z",
+      "checkedAt": "2026-12-27T05:48:13.210Z",
       "online": false,
-      "latencyMs": 251,
+      "latencyMs": 241,
       "error": "HTTP 521",
       "systemName": "JustDoWork",
       "version": "v1.0.0-rc.23",
@@ -405,7 +405,7 @@
       "signup": {
         "status": 521,
         "ok": false,
-        "ms": 584,
+        "ms": 707,
         "attempts": 1
       },
       "mirrors": [],
@@ -428,10 +428,10 @@
     },
     {
       "id": "workbuddy",
-      "checkedAt": "2026-12-26T21:51:53.940Z",
+      "checkedAt": "2026-12-27T05:48:09.970Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 1879,
+      "latencyMs": 2461,
       "error": null,
       "systemName": null,
       "version": null,
@@ -455,7 +455,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 2107,
+        "ms": 2895,
         "attempts": 1
       },
       "mirrors": [],
